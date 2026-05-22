@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lab2Mobile</string>
+
+    <string name="previous_button">Назад</string>
+    <string name="next_button">Вперед</string>
+
+    <string name="artwork_1_title">Полная Луна</string>
+    <string name="artwork_1_author">Фотография Луны</string>
+    <string name="artwork_1_description">Полная луна в ночном небе</string>
+
+    <string name="artwork_2_title">Красная Луна</string>
+    <string name="artwork_2_author">Фотография Луны</string>
+    <string name="artwork_2_description">Красная луна ночью</string>
+
+    <string name="artwork_3_title">Ночная Луна</string>
+    <string name="artwork_3_author">Фотография Луны</string>
+    <string name="artwork_3_description">Яркая луна в темноте</string>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lab2Mobile</string>
+
+    <string name="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+
+    <string name="artwork_1_title">Full Moon</string>
+    <string name="artwork_1_author">Moon Photography</string>
+    <string name="artwork_1_description">Full moon in the night sky</string>
+
+    <string name="artwork_2_title">Red Moon</string>
+    <string name="artwork_2_author">Moon Photography</string>
+    <string name="artwork_2_description">Red moon at night</string>
+
+    <string name="artwork_3_title">Night Moon</string>
+    <string name="artwork_3_author">Moon Photography</string>
+    <string name="artwork_3_description">Bright moon in darkness</string>
+</resources>
